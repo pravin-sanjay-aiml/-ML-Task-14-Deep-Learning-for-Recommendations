@@ -1,0 +1,26 @@
+{
+  "phase": "phase5",
+  "title": "Phase 5 - MLP & NeuMF",
+  "data_source": "SYNTHETIC fallback data (real MovieLens not found)",
+  "is_synthetic": true,
+  "saved_at": "2026-10-12 18:16:22",
+  "metrics": {
+    "Popularity_(reference)_HR@10": 0.3416666666666667,
+    "Task_12_MF_(ALS)_HR@10": 0.19,
+    "Task_12_BPR-MF_HR@10": 0.285,
+    "GMF_HR@10": 0.33166666666666667,
+    "MLP_HR@10": 0.3383333333333333,
+    "NeuMF_HR@10": 0.28833333333333333,
+    "Popularity_(reference)_NDCG@10": 0.19265315546393696,
+    "Task_12_MF_(ALS)_NDCG@10": 0.08701480026200036,
+    "Task_12_BPR-MF_NDCG@10": 0.15450181514902064,
+    "GMF_NDCG@10": 0.19231816520035735,
+    "MLP_NDCG@10": 0.1976959037380206,
+    "NeuMF_NDCG@10": 0.16633184502602835,
+    "neumf_beats_best_single_branch": false,
+    "best_neural_model": "MLP",
+    "neumf_parameters": 117841,
+    "epochs": 10,
+    "embedding_dim": 16
+  }
+}

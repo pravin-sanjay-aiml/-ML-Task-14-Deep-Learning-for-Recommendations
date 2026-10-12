@@ -1,0 +1,8 @@
+tensorflow>=2.12
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+jinja2
+jupyter

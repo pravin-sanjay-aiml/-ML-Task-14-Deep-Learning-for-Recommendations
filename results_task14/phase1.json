@@ -1,0 +1,14 @@
+{
+  "phase": "phase1",
+  "title": "Phase 1 - Why deep learning",
+  "data_source": "SYNTHETIC fallback data (real MovieLens not found)",
+  "is_synthetic": true,
+  "saved_at": "2026-10-12 15:00:54",
+  "metrics": {
+    "paragraph_written": true,
+    "mf_as_dnn_special_case_max_abs_diff": 0.0,
+    "bpr_norm_vs_popularity_spearman": 0.4908895307472625,
+    "bpr_top10_mean_popularity_percentile": 0.9887342968315731,
+    "bpr_top10_share_from_top20pct_popular": 0.999
+  }
+}

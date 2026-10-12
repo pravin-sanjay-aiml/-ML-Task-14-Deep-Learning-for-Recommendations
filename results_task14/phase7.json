@@ -1,0 +1,20 @@
+{
+  "phase": "phase7",
+  "title": "Phase 7 - Wide & Deep",
+  "data_source": "SYNTHETIC fallback data (real MovieLens not found)",
+  "is_synthetic": true,
+  "saved_at": "2026-10-12 18:26:36",
+  "metrics": {
+    "wide_deep_HR@10": 0.31,
+    "wide_deep_NDCG@10": 0.17963589381690034,
+    "neumf_HR@10": 0.29333333333333333,
+    "neumf_NDCG@10": 0.16095901432951085,
+    "wide_deep_minus_neumf_NDCG@10": 0.018676879487389497,
+    "wide_deep_HR@10_head_items": 0.6039603960396039,
+    "neumf_HR@10_head_items": 0.5379537953795379,
+    "wide_deep_HR@10_tail_items": 0.010101010101010102,
+    "neumf_HR@10_tail_items": 0.04377104377104377,
+    "wide_deep_parameters": 110331,
+    "writeup_done": true
+  }
+}
